@@ -1,4 +1,4 @@
-package ejercicio1;
+package ejercicioBanco;
 
 
 public class Main {
